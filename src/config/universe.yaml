@@ -1,0 +1,22 @@
+stocks:
+  - RELIANCE.NS
+  - HDFCBANK.NS
+  - ICICIBANK.NS
+  - TCS.NS
+  - INFY.NS
+  - HINDUNILVR.NS
+  - ITC.NS
+  - SBIN.NS
+  - BHARTIARTL.NS
+  - LT.NS
+
+indices:
+  - ^NSEI
+  - ^VIX
+  - ^GSPC
+  - ^IXIC
+
+commodities:
+  - GC=F
+  - SI=F
+  - CL=F
